@@ -1037,6 +1037,54 @@ p + p {
     margin-bottom: 1.75rem;
 }
 
+.autoria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 1.25rem;
+}
+
+.autoria-col {
+    background: linear-gradient(158deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
+    border: 1px solid var(--vidro-borda);
+    border-radius: var(--raio);
+    padding: 1.5rem;
+}
+
+.autoria-col h4 {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--acento);
+    margin-bottom: 1rem;
+}
+
+.autoria-col ul {
+    list-style: none;
+    display: grid;
+    gap: 0.65rem;
+}
+
+.autoria-col li {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--texto-suave);
+    padding-left: 1rem;
+    position: relative;
+}
+
+.autoria-col li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--linha-forte);
+}
+
 .mini-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));

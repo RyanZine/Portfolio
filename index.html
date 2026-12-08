@@ -208,6 +208,10 @@
 
                     <p>Curso <strong>Gestão de TI</strong> na Anhanguera e <strong>Engenharia de IA Aplicada</strong>
                         na UniPDS, onde nasceu o Classifier.</p>
+
+                    <p>A IA é usada como apoio no desenvolvimento, com a autoria indicada em cada projeto. O foco atual
+                        é dominar a escrita de código de forma autônoma: lógica de programação, JavaScript e SQL, antes
+                        de TypeScript, React e back-end.</p>
                 </div>
 
                 <div class="bento-card bento-stack">
@@ -216,7 +220,7 @@
                         <dt>Front-end</dt>
                         <dd><ul class="chips"><li class="chip" style="--marca: #f7df1e"><svg class="chip-ico" aria-hidden="true"><use href="#t-javascript" /></svg>JavaScript</li><li class="chip" style="--marca: #e34f26"><svg class="chip-ico" aria-hidden="true"><use href="#t-html5" /></svg>HTML5</li><li class="chip" style="--marca: #b07ff0"><svg class="chip-ico" aria-hidden="true"><use href="#t-css" /></svg>CSS</li></ul></dd>
                         <dt>Estudando</dt>
-                        <dd><ul class="chips"><li class="chip" style="--marca: #6cc24a"><svg class="chip-ico" aria-hidden="true"><use href="#t-nodejs" /></svg>Node.js</li><li class="chip">SQL</li></ul></dd>
+                        <dd><ul class="chips"><li class="chip" style="--marca: #6cc24a"><svg class="chip-ico" aria-hidden="true"><use href="#t-nodejs" /></svg>Node.js</li><li class="chip">SQL</li><li class="chip">Lógica e algoritmos</li></ul></dd>
                     </dl>
                 </div>
 
@@ -307,13 +311,14 @@
                     <div class="proj-body">
                         <h3>Classifier</h3>
                         <p class="proj-kicker">Trilhas de estudo com Machine Learning + LLM</p>
-                        <p>Uma rede neural própria em <strong>TensorFlow.js</strong> classifica o perfil do aluno e
-                            recomenda o plano; uma LLM com escopo fechado (Gemini) monta a trilha de estudos usando só
-                            o catálogo da plataforma, com saída em JSON validada e trilha padrão como plano B. Os dados
-                            entram por uma API <strong>Fastify</strong> com JSON Schema, o feedback dos alunos alimenta
-                            o retreino do modelo e um simulador roda a classificação direto no navegador.</p>
+                        <p>Projeto do curso de Engenharia de IA Aplicada, <strong>construído com forte apoio de IA</strong>:
+                            a concepção do problema e do fluxo é própria, e a maior parte do código foi escrita com IA. Uma rede neural
+                            simples em <strong>TensorFlow.js</strong> classifica o perfil do aluno e recomenda o plano; uma
+                            LLM com escopo fechado (Gemini) monta a trilha usando só o catálogo, com saída validada e
+                            trilha padrão como plano B, atrás de uma API <strong>Fastify</strong>. O código segue em
+                            estudo, com o objetivo de dominá-lo e reescrevê-lo de forma autônoma.</p>
                         <ul class="tags">
-                            <li style="--marca: #ff8f00">TensorFlow.js</li><li style="--marca: #8bc34a">Node.js</li><li style="--marca: #e8e8e8">Fastify</li><li style="--marca: #7b95f2">Gemini</li><li>node:test</li>
+                            <li style="--marca: #ff8f00">TensorFlow.js</li><li style="--marca: #8bc34a">Node.js</li><li style="--marca: #e8e8e8">Fastify</li><li style="--marca: #7b95f2">Gemini</li><li>node:test</li><li>Feito com apoio de IA</li>
                         </ul>
                         <div class="links">
                             <button class="link link-trailer" type="button" data-trailer="trailer-classifier">
@@ -342,8 +347,9 @@
                     <div class="mini-body">
                         <h4>Browncke</h4>
                         <p>Vitrine comercial de uma confeitaria artesanal com delivery na Zona Sul de São Paulo.
-                            Desenvolvi uma página responsiva com hero, carrossel de sabores, cardápio e informações
-                            de atendimento, com pedidos encaminhados para o WhatsApp.</p>
+                            Página responsiva com hero, carrossel de sabores, cardápio e informações
+                            de atendimento, com pedidos encaminhados para o WhatsApp. Desenvolvida em parceria
+                            com IA.</p>
                         <ul class="tags"><li style="--marca: #f0703f">HTML</li><li style="--marca: #b07ff0">CSS</li><li style="--marca: #f7df1e">JavaScript</li></ul>
                         <div class="links">
                             <a class="link" href="https://browncke.vercel.app/" target="_blank" rel="noopener noreferrer">Ver site <svg class="icon-sm" aria-hidden="true"><use href="#i-arrow" /></svg></a>
@@ -359,11 +365,28 @@
                     <div class="mini-body">
                         <h4>Pequenos Programadores</h4>
                         <p>Site de cursos de programação para crianças, feito em equipe de sete pessoas no curso da
-                            Rede Despertar Sonhos. Fiquei com parte da estrutura em HTML e cuidei do repositório do
+                            Rede Despertar Sonhos. Responsável por parte da estrutura em HTML e pelo repositório do
                             grupo.</p>
                         <ul class="tags"><li style="--marca: #f0703f">HTML</li><li style="--marca: #b07ff0">CSS</li><li style="--marca: #f7df1e">JavaScript</li><li>Scrum</li></ul>
                         <div class="links">
                             <a class="link" href="https://github.com/RyanZine/Projeto-PP" target="_blank" rel="noopener noreferrer">Código <svg class="icon-sm" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="mini spot">
+                    <div class="capa" style="--cor: #ea580c" aria-hidden="true">
+                        <img loading="lazy" decoding="async" src="img/projetos/brasa-viva-logo.webp" width="96" height="96" alt="">
+                        <span class="capa-path">~/brasa-viva</span>
+                    </div>
+                    <div class="mini-body">
+                        <h4>Brasa Viva</h4>
+                        <p>Site institucional de um restaurante de grelhados, com cardápio, sobre e contato, responsivo
+                            para celular e tablet e com SEO básico e Open Graph. Front-end de autoria própria, do HTML ao CSS.</p>
+                        <ul class="tags"><li style="--marca: #f0703f">HTML</li><li style="--marca: #b07ff0">CSS</li><li style="--marca: #f7df1e">JavaScript</li></ul>
+                        <div class="links">
+                            <a class="link" href="https://brasa-viva.vercel.app/" target="_blank" rel="noopener noreferrer">Ver site <svg class="icon-sm" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                            <a class="link" href="https://github.com/RyanZine/BrasaViva" target="_blank" rel="noopener noreferrer">Código <svg class="icon-sm" aria-hidden="true"><use href="#i-arrow" /></svg></a>
                         </div>
                     </div>
                 </article>
@@ -379,9 +402,9 @@
                             balcão (com PIN) prepara e entrega, e o lojista cuida de cardápio, cupons e resumo do dia.
                             Os dados ficam no navegador, e a loja também serve de testes para o CartBoost.AI.</p>
                         <ol class="evolucao" aria-label="Evolução do projeto">
-                            <li><span>mar/2026</span> landing page estática</li>
+                            <li><span>mar/2026</span> landing page estática, de autoria própria</li>
                             <li><span>set/2026</span> logo própria, SEO e imagens comprimidas</li>
-                            <li><span>out/2026</span> cardápio dinâmico, carrinho completo, balcão e painel do lojista, com apoio de IA</li>
+                            <li><span>out/2026</span> experimentos com IA: cardápio dinâmico, carrinho completo, balcão e painel do lojista</li>
                             <li class="evolucao-proximo"><span>próximo</span> dados compartilhados com Supabase</li>
                         </ol>
                         <ul class="tags"><li style="--marca: #f0703f">HTML</li><li style="--marca: #b07ff0">CSS</li><li style="--marca: #f7df1e">JavaScript</li></ul>
@@ -391,6 +414,39 @@
                         </div>
                     </div>
                 </article>
+            </div>
+
+            <h3 class="subhead">Autoria e uso de IA</h3>
+            <p class="subhead-note">Indicação, por projeto, do que é de autoria própria e do que teve apoio de IA.</p>
+
+            <div class="autoria">
+                <div class="autoria-col">
+                    <h4>Autoria própria</h4>
+                    <ul>
+                        <li>Pequenos Programadores: parte da estrutura em HTML e a organização do repositório.</li>
+                        <li>Brasa Viva: front-end do site do restaurante.</li>
+                        <li>Coffe Peace: estrutura inicial (landing page).</li>
+                    </ul>
+                </div>
+                <div class="autoria-col">
+                    <h4>Com apoio de IA</h4>
+                    <ul>
+                        <li>Classifier: API, modelo, integração com a LLM e testes.</li>
+                        <li>Browncke: desenvolvimento em parceria com IA.</li>
+                        <li>Coffe Peace: experimentos com IA (cardápio dinâmico, carrinho, balcão e painel do lojista).</li>
+                        <li>Duas páginas da SmartRanch, na Mindloop.</li>
+                        <li>Código deste portfólio, com conteúdo e direção de design próprios.</li>
+                    </ul>
+                </div>
+                <div class="autoria-col">
+                    <h4>Estudando agora</h4>
+                    <ul>
+                        <li>Lógica de programação e estruturas de dados.</li>
+                        <li>JavaScript aprofundado, sem IA na escrita do código.</li>
+                        <li>SQL e modelagem de banco.</li>
+                        <li>Meta: reescrever de forma autônoma o que hoje foi desenvolvido com apoio de IA.</li>
+                    </ul>
+                </div>
             </div>
         </section>
 

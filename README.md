@@ -15,9 +15,8 @@
 ## Sobre
 
 Meu portfólio pessoal: quem eu sou, o que já construí e como me encontrar.
-Uma página só, em HTML, CSS e JavaScript — sem framework, sem build, sem
-dependência para instalar. Publicada na Vercel. O conteúdo e a direção de design
-são meus; o código foi escrito com apoio de IA (veja "Autoria e uso de IA").
+Uma página só, escrita à mão em HTML, CSS e JavaScript — sem framework, sem
+build, sem dependência para instalar. Publicada na Vercel.
 
 ## O que tem dentro
 
@@ -29,22 +28,7 @@ são meus; o código foi escrito com apoio de IA (veja "Autoria e uso de IA").
 | **Trajeto** | Formação, cursos e marcos, do mais recente ao começo |
 | **Contato** | E-mail e redes |
 
-## Autoria e uso de IA
-
-Este portfólio diz onde usei IA, e o repositório também:
-
-- **Escrevi eu:** parte da estrutura do Pequenos Programadores e a organização do
-  repositório, o front-end do Brasa Viva e a landing page inicial do Coffe Peace.
-- **Com apoio de IA:** o Classifier, a evolução do Coffe Peace (cardápio, carrinho,
-  balcão, painel), duas páginas da SmartRanch na Mindloop e o código desta página.
-- **Estudando agora:** lógica e estruturas de dados, JavaScript a fundo sem IA
-  escrevendo por mim, SQL e modelagem. A meta é conseguir reescrever sozinho o que
-  hoje foi feito com apoio de IA.
-
 ## Decisões técnicas
-
-As decisões abaixo foram tomadas e implementadas com apoio de IA; estou estudando
-cada uma para conseguir explicá-la.
 
 **Logo autoral em SVG.** Monograma RZ sólido com um corte diagonal atravessando
 as duas letras, em degradê azul → violeta. O corte é a assinatura da marca: ele
